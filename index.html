@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Walfred Wayne Zurbano | E-Portfolio</title>
+  <meta name="description" content="E-Portfolio of Walfred Wayne Zurbano, Computer Engineering student at Hamad Bin Khalifa University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Walfred Zurbano<span>// e-portfolio</span></a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('open')">Menu</button>
+      <nav class="nav">
+        <a href="index.html" class="active">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="reflection.html">Reflection</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Computer Engineering · HBKU</p>
+      <h1>Walfred Wayne Zurbano</h1>
+      <p class="lead">Computer Engineering student building embedded systems, robotics, and telemetry hardware, and learning to explain them clearly.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="projects.html">View my work</a>
+        <a class="btn btn-ghost" href="resume.html">Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ME ===== -->
+  <section class="block" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="portrait">
+          <img src="assets/img/profile.jpg" alt="Portrait of Walfred Wayne Zurbano">
+        </div>
+        <ul class="facts">
+          <li><span>Program</span><span>B.Sc. Computer Engineering</span></li>
+          <li><span>University</span><span>Hamad Bin Khalifa University</span></li>
+          <li><span>Graduation</span><span>Expected May 2028</span></li>
+          <li><span>Course</span><span>ENG 220</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="section-label">About me</p>
+        <h2>Hi, I'm Walfred.</h2>
+        <p>I am a third-year Computer Engineering student at Hamad Bin Khalifa University in Qatar. I am most interested in computer systems, microelectronics, and embedded hardware: the place where code meets physical components.</p>
+        <p>Outside the classroom, I lead the telemetry team for Al Kawaser, HBKU's Shell Eco-marathon team, where I design a multi-node data acquisition system using ESP-series microcontrollers and a Raspberry Pi. I also mentor students as a board member of the HBKU Makers Association, work as a student lab assistant for STEM Outreach, and spent a summer as a research intern at QEERI working on water treatment.</p>
+        <p>This portfolio collects my work from ENG 220, Technical and Professional Communication. Each piece shows a different way of explaining technical work to a reader, from describing a mechanism to teaching a skill on video.</p>
+
+        <h3 style="margin-top:30px">Skills</h3>
+        <ul class="chips">
+          <li>Python</li><li>C</li><li>C#</li><li>Arduino</li><li>ESP32</li><li>Raspberry Pi</li>
+          <li>REV &amp; TETRIX Robotics</li><li>3D Printing</li><li>Soldering</li><li>Technical Writing</li><li>Public Speaking</li><li>Leadership</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS ===== -->
+  <section class="block">
+    <div class="wrap">
+      <p class="section-label">Currently</p>
+      <h2>What I'm working on</h2>
+      <div class="cards">
+        <div class="card">
+          <span class="tag">Telemetry Team Lead</span>
+          <h3>Al Kawaser · Shell Eco-marathon</h3>
+          <p>Building a multi-node telemetry system that tracks power, temperature, wind, and GPS data, plus simulations that compute energy-efficient racing profiles.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Board Mentor</span>
+          <h3>HBKU Makers Association</h3>
+          <p>Planning the semester project roadmap and guiding 30+ members through hardware assembly, microcontroller programming, and debugging.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Student Lab Assistant</span>
+          <h3>STEM Outreach</h3>
+          <p>Assembling demonstration robots with REV Robotics and TETRIX kits and supporting students during hands-on outreach events.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <p class="section-label">Contact</p>
+      <h2>Get in touch</h2>
+      <div class="contact-row">
+        <a class="card" href="mailto:zurbanowalfredwayne@gmail.com">
+          <span class="tag">Email</span>
+          <h3>Send me an email</h3>
+          <p>zurbanowalfredwayne@gmail.com</p>
+        </a>
+        <a class="card" href="https://www.linkedin.com/in/walfred-wayne-zurbano-43046b41a" target="_blank" rel="noopener">
+          <span class="tag">LinkedIn</span>
+          <h3>Connect with me</h3>
+          <p>linkedin.com/in/walfred-wayne-zurbano</p>
+        </a>
+        <a class="card" href="assets/docs/Walfred_Zurbano_CV.pdf" target="_blank">
+          <span class="tag">Resume</span>
+          <h3>Download my CV</h3>
+          <p>PDF · Updated November 2026</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Walfred Wayne Zurbano · ENG 220 E-Portfolio</span>
+      <span><a href="index.html">About</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="reflection.html">Reflection</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

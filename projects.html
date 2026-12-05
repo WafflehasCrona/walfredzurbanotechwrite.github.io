@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Walfred Wayne Zurbano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Walfred Zurbano<span>// e-portfolio</span></a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('open')">Menu</button>
+      <nav class="nav">
+        <a href="index.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="reflection.html">Reflection</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Selected course work · ENG 220</p>
+      <h1>Projects</h1>
+      <p>Four assignments from Technical and Professional Communication. Each one asked me to explain something technical to a different reader, in a different format.</p>
+      <nav class="toc">
+        <a href="#mechanism">01 · Mechanism Description</a>
+        <a href="#instructions">02 · Written Instructions</a>
+        <a href="#video">03 · Instructional Video</a>
+        <a href="#proposal">04 · Innovation Proposal</a>
+      </nav>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ===== 01 MECHANISM DESCRIPTION ===== -->
+    <article class="project" id="mechanism">
+      <div class="wrap project-grid">
+        <div>
+          <span class="project-num">01 · INDIVIDUAL</span>
+          <h2>Mechanism Description: Nutcracker</h2>
+          <p class="subtitle">How four simple parts turn a squeeze into enough force to crack a shell.</p>
+
+          <p>In this assignment, I chose an everyday mechanism and described how it works to a general reader. I picked the nutcracker because it is a clear example of a lever: two arms rotate around a pivot, and the force from the user's hand is focused onto the crushing teeth. The description breaks the tool into four parts (handle grips, arms, crushing teeth, and pivot point) and explains the location, material, and function of each one.</p>
+
+          <div class="detail">
+            <h3>Communication skills shown</h3>
+            <ul>
+              <li>Organizing a description from the whole mechanism down to its parts</li>
+              <li>Using a labeled figure and referring to it in the text</li>
+              <li>Writing precise, objective technical language for a non-expert</li>
+              <li>Citing sources in IEEE format</li>
+            </ul>
+          </div>
+
+          <div class="ai-note"><strong>AI use:</strong> AI was used only to check for redundancy and grammar errors. The content, structure, and part descriptions are my own.</div>
+
+          <div class="btns">
+            <a class="btn btn-primary" href="assets/docs/Mechanism_Description_Nutcracker.pdf" target="_blank">Read the full document</a>
+            <a class="btn btn-outline" href="assets/docs/Mechanism_Description_Nutcracker.pdf" download>Download PDF</a>
+          </div>
+        </div>
+
+        <figure class="project-media">
+          <img src="assets/img/nutcracker.png" alt="Nutcracker with labeled parts: pivot point, crushing teeth, arms, and handle grips">
+          <figcaption>Figure 1 from the paper: nutcracker with part labels</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- ===== 02 WRITTEN INSTRUCTIONS ===== -->
+    <article class="project" id="instructions">
+      <div class="wrap project-grid">
+        <div>
+          <span class="project-num">02 · INDIVIDUAL</span>
+          <h2>Written Instructions: SG90 Servo + Arduino Uno</h2>
+          <p class="subtitle">From installing the Arduino IDE to watching the servo move.</p>
+
+          <p>This assignment asked for a complete set of instructions that a reader could follow on their own. I wrote a guide for connecting an SG90 micro servo motor to an Arduino Uno, aimed at readers who know basic circuits and programming but have little experience with microcontrollers. The document walks through four steps: installing the IDE, wiring the board, writing a test program, and testing the motor. I built the circuit myself and took the photos and screenshots used in the figures.</p>
+
+          <div class="detail">
+            <h3>Communication skills shown</h3>
+            <ul>
+              <li>Defining the purpose, audience assumptions, and required materials up front</li>
+              <li>Using notes, cautions, and warnings at the right level of severity</li>
+              <li>Writing numbered, imperative steps with matching figures</li>
+              <li>Pairing each step with a check so the reader knows it worked</li>
+            </ul>
+          </div>
+
+          <div class="ai-note"><strong>AI use:</strong> AI was used only to check grammar and format the references. All steps, including building the circuit, were written and done by me.</div>
+
+          <div class="btns">
+            <a class="btn btn-primary" href="assets/docs/Written_Instructions_Servo_Arduino.pdf" target="_blank">Read the full document</a>
+            <a class="btn btn-outline" href="assets/docs/Written_Instructions_Servo_Arduino.pdf" download>Download PDF</a>
+          </div>
+        </div>
+
+        <figure class="project-media">
+          <div class="media-pair">
+            <img src="assets/img/servo-setup.jpg" alt="Servo motor connected to an Arduino Uno in front of a computer running the Arduino IDE">
+            <img src="assets/img/servo-schematic.jpg" alt="Wiring schematic from the SG90 servo to the Arduino Uno">
+          </div>
+          <figcaption>Left: the finished setup. Right: the wiring schematic from Step 2.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- ===== 03 INSTRUCTIONAL VIDEO ===== -->
+    <article class="project" id="video">
+      <div class="wrap project-grid">
+        <div>
+          <span class="project-num">03 · INDIVIDUAL</span>
+          <h2>Instructional Video: Soldering Header Pins onto a PCB</h2>
+          <p class="subtitle">A narrated tutorial on soldering through-hole header pins.</p>
+
+          <p>For this assignment, I turned a hands-on skill into a short instructional video. Many hobby boards arrive without pins attached, so the video shows how to solder through-hole header pins onto a PCB so the board can plug into a breadboard. It opens with narrated slides on what soldering is and the safety precautions, then switches to close-up footage of each step at the workbench.</p>
+
+          <div class="detail">
+            <h3>Communication skills shown</h3>
+            <ul>
+              <li>Planning and scripting for a spoken, visual format instead of a written one</li>
+              <li>Presenting safety information before the procedure begins</li>
+              <li>Filming close-ups so the viewer can see small details clearly</li>
+              <li>Using on-screen text and pacing to support the narration</li>
+            </ul>
+          </div>
+
+          <!-- Add your AI declaration for the video here if the assignment had one, e.g.:
+          <div class="ai-note"><strong>AI use:</strong> ...</div> -->
+
+          <div class="btns">
+            <a class="btn btn-outline" href="assets/video/instructional-video.mp4" target="_blank">Open video in a new tab</a>
+          </div>
+        </div>
+
+        <figure class="project-media video-frame">
+          <video controls preload="metadata" poster="assets/img/video-poster.jpg">
+            <source src="assets/video/instructional-video.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="assets/video/instructional-video.mp4">Download it here.</a>
+          </video>
+        </figure>
+      </div>
+    </article>
+
+    <!-- ===== 04 INNOVATION PROPOSAL ===== -->
+    <article class="project" id="proposal">
+      <div class="wrap project-grid">
+        <div>
+          <span class="project-num">04 · TEAM PROJECT</span>
+          <h2>Innovation Proposal: Kinetic Induction Flooring</h2>
+          <p class="subtitle">Powering green urban infrastructure with foot traffic.</p>
+
+          <p>The innovation proposal was a group project. As Team GreenWalk, we proposed installing kinetic induction flooring, which generates electricity from people walking over it, to help power green urban infrastructure. The proposal was written for Msheireb Properties as the client, so it had to make a persuasive case for a real organization rather than just describe a technology.</p>
+
+          <div class="detail">
+            <h3>Communication skills shown</h3>
+            <ul>
+              <li>Writing persuasively for a specific client and their goals</li>
+              <li>Collaborating on one document with a team of four</li>
+              <li>Structuring a formal proposal: problem, solution, and justification</li>
+              <li>Revising shared work to keep one consistent voice</li>
+            </ul>
+          </div>
+
+          <!-- Add your AI declaration for the proposal here, e.g.:
+          <div class="ai-note"><strong>AI use:</strong> ...</div> -->
+
+          <div class="btns">
+            <a class="btn btn-primary" href="https://docs.google.com/document/d/1me3r0IQixz8nR6Bg6APydVSXRQ0KarMp/edit" target="_blank" rel="noopener">Read the proposal (Google Docs)</a>
+          </div>
+        </div>
+
+        <div class="project-media proposal-panel">
+          <p class="eyebrow">Team GreenWalk</p>
+          <h3>Powering Green Urban Infrastructure Using Kinetic Induction Flooring</h3>
+          <p>Prepared for Msheireb Properties, Qatar</p>
+          <p>Submitted to Dr. Pakize Uludag</p>
+          <ul class="team">
+            <li>Walfred Wayne Zurbano</li>
+            <li>Muhammad Firjatullah</li>
+            <li>Zahra Farooq</li>
+            <li>AbdulRahman Hammoudeh</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Walfred Wayne Zurbano · ENG 220 E-Portfolio</span>
+      <span><a href="index.html">About</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="reflection.html">Reflection</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
